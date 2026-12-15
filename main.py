@@ -2,5 +2,5 @@
     return f'Hello, {name}'
 
 
-print('Hi, team')  VV22
+print('Hi, class')  VV22
 
